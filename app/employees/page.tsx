@@ -1,3 +1,5 @@
+export const dynamic = 'force-dynamic';
+
 import dbConnect from '@/lib/db';
 import Employee from '@/models/Employee';
 import Department from '@/models/Department';

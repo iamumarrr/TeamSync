@@ -1,3 +1,5 @@
+export const dynamic = 'force-dynamic';
+
 import dbConnect from '@/lib/db';
 import Department from '@/models/Department';
 import DepartmentListClient from '@/components/DepartmentListClient';
